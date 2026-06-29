@@ -1,0 +1,133 @@
+.register-page {
+  min-height: 100vh;
+
+  display: flex;
+
+  align-items: center;
+
+  background: linear-gradient(135deg, #eef2ff, #f8faff, #ffffff);
+}
+
+.register-container {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 70px;
+
+  align-items: center;
+}
+
+.register-left h1 {
+  color: var(--primary);
+
+  font-size: 48px;
+
+  margin-bottom: 20px;
+}
+
+.register-left h2 {
+  font-size: 50px;
+
+  margin-bottom: 20px;
+}
+
+.register-left p {
+  color: var(--text);
+
+  line-height: 30px;
+}
+
+.register-card {
+  background: rgba(255, 255, 255, 0.8);
+
+  backdrop-filter: blur(20px);
+
+  padding: 45px;
+
+  border-radius: 25px;
+
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.register-card h2,
+.register-card p {
+  text-align: center;
+}
+
+.register-card p {
+  margin: 15px 0 30px;
+
+  color: gray;
+}
+
+.input-box {
+  display: flex;
+
+  align-items: center;
+
+  border: 1px solid #ddd;
+
+  border-radius: 15px;
+
+  padding: 15px;
+
+  margin-bottom: 20px;
+}
+
+.input-box input {
+  flex: 1;
+
+  border: none;
+
+  outline: none;
+
+  margin-left: 15px;
+
+  font-size: 16px;
+
+  background: none;
+}
+
+.input-box i {
+  color: gray;
+}
+
+#togglePassword,
+#toggleConfirmPassword {
+  cursor: pointer;
+}
+
+.register-btn {
+  width: 100%;
+}
+
+.login-link {
+  text-align: center;
+
+  margin-top: 25px;
+}
+
+.login-link a {
+  color: var(--primary);
+
+  font-weight: 600;
+}
+
+@media (max-width: 992px) {
+  .register-container {
+    grid-template-columns: 1fr;
+
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .register-card {
+    padding: 30px;
+  }
+
+  .register-left h2 {
+    font-size: 40px;
+  }
+}

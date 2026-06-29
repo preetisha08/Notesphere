@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Dashboard | NoteSphere</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="assets/css/common.css" />
+
+    <link rel="stylesheet" href="assets/css/dashboard.css" />
+  </head>
+
+  <body>
+    <div class="dashboard">
+      <!-- Sidebar -->
+
+      <aside class="sidebar">
+        <div class="logo">
+          <i class="fa-solid fa-globe"></i>
+
+          <h2>NoteSphere</h2>
+        </div>
+
+        <ul>
+          <li class="active">
+            <i class="fa-solid fa-house"></i>
+
+            Dashboard
+          </li>
+
+          <li>
+            <i class="fa-solid fa-note-sticky"></i>
+
+            My Notes
+          </li>
+
+          <li>
+            <i class="fa-solid fa-heart"></i>
+
+            Favorites
+          </li>
+
+          <li>
+            <i class="fa-solid fa-box-archive"></i>
+
+            Archive
+          </li>
+
+          <li>
+            <i class="fa-solid fa-trash"></i>
+
+            Trash
+          </li>
+
+          <li>
+            <i class="fa-solid fa-gear"></i>
+
+            Settings
+          </li>
+
+          <li>
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Logout
+          </li>
+        </ul>
+      </aside>
+
+      <!-- Main -->
+
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <h1>Welcome Back 👋</h1>
+
+            <p>Manage all your notes from one place.</p>
+          </div>
+
+          <div class="top-actions">
+            <input type="text" placeholder="Search notes..." />
+
+            <button class="btn btn-primary" id="newNoteBtn">
+              <i class="fa-solid fa-plus"></i>
+
+              New Note
+            </button>
+          </div>
+        </header>
+
+        <section class="stats-grid">
+          <div class="card stat-box">
+            <h2 id="totalNotes">0</h2>
+
+            <p>Total Notes</p>
+          </div>
+
+          <div class="card stat-box">
+            <h2>8</h2>
+
+            <p>Favorites</p>
+          </div>
+
+          <div class="card stat-box">
+            <h2>5</h2>
+
+            <p>Archived</p>
+          </div>
+
+          <div class="card stat-box">
+            <h2>2</h2>
+
+            <p>Trash</p>
+          </div>
+        </section>
+
+        <section class="notes-section">
+          <h2>Recent Notes</h2>
+
+          <div class="notes-grid">
+            <div class="card note-card">
+              <h3>DSA Revision</h3>
+
+              <p>Complete Binary Trees and Graph Algorithms.</p>
+            </div>
+
+            <div class="card note-card">
+              <h3>Shopping List</h3>
+
+              <p>Notebook Pen Keyboard Mouse</p>
+            </div>
+
+            <div class="card note-card">
+              <h3>Mini Project</h3>
+
+              <p>Finish Login Module and MongoDB Integration.</p>
+            </div>
+
+            <div class="card note-card">
+              <h3>Meeting</h3>
+
+              <p>Discuss internship tasks and project roadmap.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!--==============================
+        NOTE MODAL
+================================-->
+
+    <div class="modal" id="noteModal">
+      <div class="modal-content">
+        <h2>Create Note</h2>
+
+        <input type="text" id="noteTitle" placeholder="Enter Title" />
+
+        <textarea id="noteText" placeholder="Write your note..."></textarea>
+
+        <div class="modal-buttons">
+          <button class="btn btn-outline" id="cancelBtn">Cancel</button>
+
+          <button class="btn btn-primary" id="saveBtn">Save</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="assets/js/dashboard.js"></script>
+  </body>
+</html>

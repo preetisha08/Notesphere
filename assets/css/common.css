@@ -1,0 +1,231 @@
+/*=========================================================
+                    GOOGLE FONT
+=========================================================*/
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+/*=========================================================
+                    ROOT VARIABLES
+=========================================================*/
+
+:root {
+  --primary: #4f46e5;
+  --secondary: #7c3aed;
+  --accent: #8b5cf6;
+
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  --white: #ffffff;
+  --black: #111827;
+
+  --text: #374151;
+  --background: #f8fafc;
+
+  --card: #ffffff;
+
+  --sidebar: #1e293b;
+
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  --radius: 18px;
+
+  --transition: 0.35s ease;
+}
+
+/*=========================================================
+                    RESET
+=========================================================*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+
+  background: var(--background);
+
+  color: var(--black);
+
+  overflow-x: hidden;
+}
+
+/*=========================================================
+                    LINKS
+=========================================================*/
+
+a {
+  text-decoration: none;
+
+  color: inherit;
+}
+
+/*=========================================================
+                    LIST
+=========================================================*/
+
+ul {
+  list-style: none;
+}
+
+/*=========================================================
+                    IMAGES
+=========================================================*/
+
+img {
+  width: 100%;
+
+  display: block;
+}
+
+/*=========================================================
+                    BUTTONS
+=========================================================*/
+
+.btn {
+  display: inline-block;
+
+  padding: 14px 34px;
+
+  border-radius: 50px;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  transition: var(--transition);
+
+  cursor: pointer;
+
+  border: none;
+}
+
+.btn-primary {
+  background: var(--primary);
+
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--secondary);
+
+  transform: translateY(-4px);
+}
+
+.btn-outline {
+  border: 2px solid var(--primary);
+
+  color: var(--primary);
+
+  background: white;
+}
+
+.btn-outline:hover {
+  background: var(--primary);
+
+  color: white;
+}
+
+/*=========================================================
+                    CONTAINER
+=========================================================*/
+
+.container {
+  width: 90%;
+
+  max-width: 1300px;
+
+  margin: auto;
+}
+
+/*=========================================================
+                    SECTION
+=========================================================*/
+
+section {
+  padding: 90px 0;
+}
+
+/*=========================================================
+                    TITLE
+=========================================================*/
+
+.section-title {
+  text-align: center;
+
+  font-size: 42px;
+
+  margin-bottom: 20px;
+
+  color: var(--black);
+}
+
+.section-subtitle {
+  text-align: center;
+
+  color: var(--text);
+
+  max-width: 700px;
+
+  margin: auto;
+
+  line-height: 28px;
+}
+
+/*=========================================================
+                    CARDS
+=========================================================*/
+
+.card {
+  background: white;
+
+  border-radius: var(--radius);
+
+  box-shadow: var(--shadow);
+
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/*=========================================================
+                    SCROLLBAR
+=========================================================*/
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ddd;
+}
+
+/*=========================================================
+                    RESPONSIVE
+=========================================================*/
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 32px;
+  }
+
+  .btn {
+    padding: 12px 28px;
+  }
+}
